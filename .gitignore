@@ -1,0 +1,7 @@
+.storage_conn
+.storage_account_name
+downloaded_*
+downloaded-copy.pdf
+audit-from-cloud.log
+.azure/
+*.env

@@ -1,0 +1,23 @@
+2026-08-08T14:49:50Z | user=fci | action=LIST | file=- | listed container contents
+2026-08-08T15:06:58Z | user=fci | action=UPLOAD | file=e810b2ec-ff1a-4d8f-9639-afa657585562-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-08T15:07:01Z | user=fci | action=LIST | file=- | listed container contents
+2026-08-08T18:20:40Z | user=fci | action=UPLOAD | file=0de72a2e-5b55-47ae-89f0-70fc8d7b59cf-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-08T18:25:21Z | user=fci | action=LIST | file=- | listed container contents
+2026-08-08T18:25:24Z | user=fci | action=SHARE | file=0de72a2e-5b55-47ae-89f0-70fc8d7b59cf-sample-statement.pdf | expiry=2026-08-08T19:25Z
+2026-08-08T18:47:13Z | user=fci | action=SHARE | file=0de72a2e-5b55-47ae-89f0-70fc8d7b59cf-sample-statement.pdf | expiry=2026-08-08T18:49Z
+2026-08-08T19:14:40Z | user=fci | action=SHARE | file=0de72a2e-5b55-47ae-89f0-70fc8d7b59cf-sample-statement.pdf | expiry=2026-08-08T19:16Z
+2026-08-08T19:52:47Z | user=fci | action=REVOKE | file=- | auditor-access policy deleted, all outstanding links invalidated
+2026-08-09T14:18:21Z | user=fci | action=UPLOAD | file=8cf1d5e9-e313-4c6d-a59a-15d24168e3aa-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-09T14:18:26Z | user=fci | action=LIST | file=- | listed container contents
+2026-08-09T14:18:31Z | user=fci | action=SHARE | file=8cf1d5e9-e313-4c6d-a59a-15d24168e3aa-sample-statement.pdf | policy=share-1786285107 expiry=2026-08-10T14:18Z
+2026-08-09T15:18:40Z | user=fci | action=UPLOAD | file=5369f93d-d5eb-4acd-9817-68d12141b155-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-09T15:18:45Z | user=fci | action=LIST | file=- | listed container contents
+2026-08-09T15:18:51Z | user=fci | action=SHARE | file=5369f93d-d5eb-4acd-9817-68d12141b155-sample-statement.pdf | policy=share-1786288728 expiry=2026-08-10T15:18Z
+2026-08-09T15:29:42Z | user=fci | action=UPLOAD | file=4b124091-3cef-43ba-bb36-8a0247d93274-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-09T15:29:48Z | user=fci | action=SHARE | file=4b124091-3cef-43ba-bb36-8a0247d93274-sample-statement.pdf | policy=share-1786289384 expiry=2026-08-09T15:31Z
+2026-08-09T15:39:25Z | user=fci | action=UPLOAD | file=9ef06834-d2cb-434d-beff-739679024160-sample-statement.pdf | source=/home/fci/Documents/sample-statement.pdf
+2026-08-09T15:39:31Z | user=fci | action=SHARE | file=9ef06834-d2cb-434d-beff-739679024160-sample-statement.pdf | policy=share-1786289967 expiry=2026-08-10T15:39Z
+2026-08-09T15:39:35Z | user=fci | action=REVOKE | file=- | policy=share-1786289967 deleted, that link is now invalid
+2026-08-09T16:10:37Z | user=fci | action=DOWNLOAD | file=9ef06834-d2cb-434d-beff-739679024160-sample-statement.pdf | saved_to=./downloaded-copy.pdf
+2026-08-09T16:10:41Z | user=fci | action=DELETE | file=9ef06834-d2cb-434d-beff-739679024160-sample-statement.pdf | 
+2026-08-09T16:10:45Z | user=fci | action=LIST | file=- | listed container contents
