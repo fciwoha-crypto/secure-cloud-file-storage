@@ -1,4 +1,6 @@
 # Secure Cloud File Storage System
+### [https://github.com/Frankychima/secure-cloud-file-storage.git](https://github.com/Frankychima/secure-cloud-file-storage.git)
+---
 
 A lightweight, auditable file-sharing tool built for LedgerPoint, a boutique accounting firm, so staff can upload sensitive client financial statements and generate **time-limited, revocable, no-login-required links** for external auditors without ever making storage public.
 
@@ -20,7 +22,7 @@ Built on **Azure Blob Storage** and **Azure CLI**, driven entirely by a small se
 - [Audit Logging](#audit-logging)
 - [Cleaning Up (Avoiding Ongoing Cost)](#cleaning-up-avoiding-ongoing-cost)
 - [Troubleshooting](#troubleshooting)
-- [Documentation](#documentation)
+- [Documentations](#documentations)
 
 ---
 

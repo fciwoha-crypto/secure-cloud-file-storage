@@ -1,4 +1,6 @@
 # Secure Cloud File Storage System
+#### [https://github.com/Frankychima/secure-cloud-file-storage.git](https://github.com/Frankychima/secure-cloud-file-storage.git)
+---
 
 This is a guide from an empty Azure account to a fully working, documented, project. Every command below is meant to be typed using **azure cli**.
 
@@ -498,12 +500,12 @@ ledgerpoint-secure-storage/
 
 ---
 
-After completion of this project it its pushed to Github
+After completion of this project it its pushed to Github, comfirm with this URL [https://github.com/Frankychima/secure-cloud-file-storage.git](https://github.com/Frankychima/secure-cloud-file-storage.git)
 ```bash
 git add .
 git commit -m "Secure Cloud File Storage System - corrected per-share policy design"
 git branch -M main
-git remote add origin <your-github-repo-url>
+git remote add origin https://github.com/Frankychima/secure-cloud-file-storage.git
 git push -u origin main
 ```
 
